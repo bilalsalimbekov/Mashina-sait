@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+    <div class="nav-bar">
+        <h1 class="logo">ELITE CARS</h1>
+        <button id="theme-toggle" class="theme-btn">Түстү алмаштыруу</button>
+    </div>
+    <div class="hero-section">
+        <h1>Сиздин кыялыңыздагы унаа</h1>
+        <div class="filter-box">
+            <input type="text" id="searchInput" placeholder="Унаа издөө...">
+            <select id="sortSelect">
+                <option value="all">Баары</option>
+                <option value="low">Арзанынан баштап</option>
+                <option value="high">Кымбатынан баштап</option>
+            </select>
+        </div>
+    </div>
+</header>
+
+<main class="container" id="car-list">
+    <!-- Унаалар JS аркылуу келет -->
+</main>
+
+<div id="modal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+    <div id="caption"></div>
+</div>
+
+<section class="registration-section">
+    <h2>Бизге кошулуңуз</h2>
+    <form id="regForm" class="reg-form">
+        <input type="text" placeholder="Атыңыз" required>
+        <input type="email" placeholder="Email" required>
+        <button type="submit" class="buy-btn">Катталуу</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 ELITE CARS KG. Бардык укуктар корголгон.</p>
+</footer>
+
+<a href="https://wa.me" class="whatsapp-float" target="_blank">
+    <img src="https://wikimedia.org" alt="WA">
+    <span>Жардам керекпи?</span>
+</a>
+
+     <div style="text-align: right; padding: 10px;">
+    <button onclick="openAuth()">Кирүү / Катталуу</button>
+</div>
+
+<div id="authModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeAuth()">&times;</span>
+        <h2 id="modalTitle">Кирүү</h2>
+        <input type="email" placeholder="Email" style="display:block; margin: 10px auto; width: 80%;">
+        <input type="password" placeholder="Пароль" style="display:block; margin: 10px auto; width: 80%;">
+        <button style="background: orange; border: none; padding: 10px 20px; cursor: pointer;">Аткаруу</button>
+        <p onclick="toggleAuth()" style="cursor:pointer; color: blue; font-size: 12px;">Аккаунт жокпу? Катталуу</p>
+    </div>
+</div>
+
+        <header>
+    <h1>Эң мыкты жол тандабастардын топтому<h1>
+<p>Биздин каталогдон сиз өзүңүзгө жаккан моделди таап, техникалык мүнөздөмөлөрү менен тааныша аласыз. Бардык унаалар толук текшерүүдөн өткөн.<p>
+  </header>
+  <main>
+    <section id="horses-container"></section>
+
+      <aside id="cart" class="animated-cart">
+    <h2>Корзина</h2>
+    <ul id="cart-items"></ul>
+    <p>Жалпы баа: $<span id="total">0</span></p>
+    
+    <button id="mbank-btn" onclick="alert('Мбанкка багытталууда...')">
+        <span style="background: white; color: #00ADEF; padding: 0 5px; border-radius: 3px;">M</span> 
+        Төлөө (MBANK)
+    </button>
+</aside>
+  </main>
+
+
+  <!-- Sound effect -->
+  <audio id="horse-sound" src="https://www.fesliyanstudios.com/play-mp3/387"></audio>
+
+  <!-- PayPal SDK -->
+  <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD"></script>
+ 
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
